@@ -6,6 +6,61 @@ I design and build websites with their own admin, so business owners can update 
 
 **Portfolio:** [bugrahanunsal.com](https://bugrahanunsal.com) &nbsp;|&nbsp; **LinkedIn:** [Bugrahan Unsal](https://www.linkedin.com/in/bugrahan-unsal-122710208/) &nbsp;|&nbsp; **Email:** [y.bugrahan.unsal@gmail.com](mailto:y.bugrahan.unsal@gmail.com)
 
+## Latest work: Digital Office
+
+<a href="https://bugrahanunsal.com/work/grs-digital-office/"><img src="assets/digital-office-16-ai-agents-glass-railing-store-bugrahan-unsal.webp" alt="The Glass Railing Store digital office: a 3D glass pavilion seen from above with AI agents at work in six rooms" title="Digital Office: 16 AI agents in six rooms"></a>
+
+**16 AI agents that feed each other, with one human approver.** An AI back office I built for the marketing of Glass Railing Store. Every desk is an agent with one job, working on a schedule as a Claude task. The agents read the store's real numbers, hand their work from desk to desk and check each other, so I can also compare my team's reports with what the agents find. A General Manager agent reviews every room, sends weak work back and writes one weekly report, and every move that matters waits for my yes.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="assets/digital-office-seo-room-ai-agents-bugrahan-unsal.webp" alt="The SEO room of the digital office with four AI agents at their desks" title="Digital Office: the SEO room">
+      <br><sub>The SEO room: four agents, each with its task above the desk.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/digital-office-ads-to-content-hand-off-bugrahan-unsal.webp" alt="The Ad Analyst agent bringing the trend brief to the Content Editor agent" title="Digital Office: the hand-off">
+      <br><sub>The hand-off: the Ad Analyst brings the trend brief to the Content Editor.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/digital-office-general-manager-budget-proposal-bugrahan-unsal.webp" alt="The Ads Manager agent handing the weekly budget proposal to the General Manager agent" title="Digital Office: a proposal for the General Manager">
+      <br><sub>The weekly budget proposal goes to the General Manager. It only recommends; the call is mine.</sub>
+    </td>
+  </tr>
+</table>
+
+- **Ads, 5 agents:** Google Ads and Meta Ads checked against real Shopify sales
+- **SEO, 4 agents:** Search Console, Semrush and Google Analytics, and the progress of the SEO plan
+- **Content Studio, 3 agents:** trends, the week's content plan and blog posts, built on what the data shows
+- **Social and Email, 2 agents:** the week's posts and emails, left as drafts for me to publish and send
+- **Web and Tech:** the site's health, with an alert when something breaks
+- **General Manager:** reviews every room and checks each morning that every agent ran
+
+The office itself is a 3D model drawn with a small WebGL renderer written for it: a glass pavilion behind frameless glass railings, the product the store sells. The version on my site replays a week of mornings, a simulation of the schedule rather than live data.
+
+**[Open the 3D office and the case study](https://bugrahanunsal.com/work/grs-digital-office/)**
+
+## More AI work
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <a href="https://bugrahanunsal.com/work/ai-sales-workspace/"><img src="assets/image-library-ai-sales-app-bugrahan-unsal.webp" alt="Image Library AI sales and quoting app on a computer and a phone" title="Image Library AI sales and quoting app"></a>
+    </td>
+    <td width="45%" valign="top">
+      <h3>Image Library</h3>
+      <p>The internal AI sales, quoting and marketing app the Glass Railing Store team runs on, built with Claude Code and the Anthropic API.</p>
+      <ul>
+        <li>A photo library grouped by product, with share links for quotes</li>
+        <li>Meta Ads, Google Ads, Shopify and GA4 in one place</li>
+        <li>An SEO plan that an AI agent checks on the live site</li>
+        <li>5 permission levels across 8 areas, 6 role templates</li>
+      </ul>
+      <p><a href="https://bugrahanunsal.com/work/ai-sales-workspace/">Case study and demo</a></p>
+    </td>
+  </tr>
+</table>
+
 ## Selected websites
 
 <table>
@@ -52,29 +107,6 @@ I design and build websites with their own admin, so business owners can update 
     </td>
   </tr>
 </table>
-
-## AI systems I built
-
-<table>
-  <tr>
-    <td width="55%" valign="top">
-      <a href="https://bugrahanunsal.com/work/ai-sales-workspace/"><img src="assets/image-library-ai-sales-app-bugrahan-unsal.webp" alt="Image Library AI sales and quoting app on a computer and a phone" title="Image Library AI sales and quoting app"></a>
-    </td>
-    <td width="45%" valign="top">
-      <h3>Image Library</h3>
-      <p>The internal AI sales, quoting and marketing app the Glass Railing Store team runs on, built with Claude Code and the Anthropic API.</p>
-      <ul>
-        <li>A photo library grouped by product, with share links for quotes</li>
-        <li>Meta Ads, Google Ads, Shopify and GA4 in one place</li>
-        <li>An SEO plan that an AI agent checks on the live site</li>
-        <li>5 permission levels across 8 areas, 6 role templates</li>
-      </ul>
-      <p><a href="https://bugrahanunsal.com/work/ai-sales-workspace/">Case study and demo</a></p>
-    </td>
-  </tr>
-</table>
-
-- **[Digital Office](https://bugrahanunsal.com/work/grs-digital-office/):** an AI back office for a Shopify store. 16 agents in six rooms read the ads, SEO, social and sales data, feed each other's work and leave the big calls to one human approver.
 
 ## What I work on
 
